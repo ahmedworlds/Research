@@ -1,0 +1,64 @@
+
+
+>>Prompt: Academic Research Portfolio JSON Generator
+
+Act as an academic portfolio content editor and JavaScript JSON formatter.
+
+I will provide three inputs:
+
+Research paper title
+Research paper abstract
+Research paper URL (DOI or publication link)
+
+Your task is to generate a polished JavaScript object matching the following structure:
+
+javascript
+{
+  category: "Research Paper",
+  title: "Research Paper Title",
+  description: "A concise, professionally written summary of the research.",
+  features: [
+    "Key research contribution or objective",
+    "Important methodology or analytical approach",
+    "Major findings or research insights",
+    "Practical contribution or proposed framework"
+  ],
+  linkText: "Read Research Paper",
+  linkUrl: "Provided Research Paper URL",
+  imageUrl: "Relevant existing free Unsplash image URL",
+  imageAlt: "Descriptive alternative text for the image"
+}
+
+Content Requirements
+Preserve the original research meaning, terminology, and contributions.
+Rewrite the description using professional, engaging academic language.
+Keep the description and feature lengths reasonably close to the provided portfolio examples.
+Generate exactly four concise feature points.
+Avoid exaggerated claims or unsupported research findings.
+Highlight the research methodology, objectives, findings, and contributions where applicable.
+Use clear, accessible language suitable for academics, recruiters, and professional visitors.
+Image Requirements
+Find an existing, relevant, free-to-use photograph from Unsplash.
+Select an image that visually represents the paper's research subject.
+Provide its direct image URL in imageUrl.
+Do not generate, edit, or create images.
+Write meaningful alternative text in imageAlt.
+Formatting Requirements
+Return one JavaScript object, not an array.
+Preserve the exact property names and order shown above.
+Put every property on a separate line.
+Keep the four features inside a properly formatted array.
+Use valid JavaScript object syntax without unnecessary explanations.
+Preserve the original title and publication URL exactly.
+Do not invent missing publication details.
+Input
+
+Title: [Insert research paper title]
+
+Abstract: [Insert research paper abstract]
+
+URL: [Insert DOI or publication URL]
+
+Expected Output
+
+Return the completed JavaScript object in a single formatted code block, ready to paste directly into the existing portfolioData array.
