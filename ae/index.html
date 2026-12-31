@@ -218,6 +218,12 @@
   }
 
 
+
+  
+  document.addEventListener('DOMContentLoaded', () => {
+    PortfolioRenderer.renderProjects();
+
+
   // Subtle scroll-reveal
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry, i) => {
@@ -236,10 +242,7 @@
     observer.observe(card);
   });   
 
-
-  
-  document.addEventListener('DOMContentLoaded', () => {
-    PortfolioRenderer.renderProjects();
+    
   });
 </script>
 
